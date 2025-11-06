@@ -1,0 +1,8 @@
+D:\LTUngdungdoanhnghep\QLSPCuaHang\obj\Debug\net9.0\QLSPCuaHang.csproj.AssemblyReference.cache
+D:\LTUngdungdoanhnghep\QLSPCuaHang\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\LTUngdungdoanhnghep\QLSPCuaHang\obj\Debug\net9.0\QLSPCuaHang.GeneratedMSBuildEditorConfig.editorconfig
+D:\LTUngdungdoanhnghep\QLSPCuaHang\obj\Debug\net9.0\QLSPCuaHang.AssemblyInfoInputs.cache
+D:\LTUngdungdoanhnghep\QLSPCuaHang\obj\Debug\net9.0\QLSPCuaHang.AssemblyInfo.cs
+D:\LTUngdungdoanhnghep\QLSPCuaHang\obj\Debug\net9.0\QLSPCuaHang.csproj.CoreCompileInputs.cache
+D:\LTUngdungdoanhnghep\QLSPCuaHang\obj\Debug\net9.0\QLSPCuaHang.MvcApplicationPartsAssemblyInfo.cs
+D:\LTUngdungdoanhnghep\QLSPCuaHang\obj\Debug\net9.0\QLSPCuaHang.MvcApplicationPartsAssemblyInfo.cache
